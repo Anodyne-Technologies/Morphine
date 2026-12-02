@@ -77,3 +77,10 @@ Complete reference organized by namespace:
   - [Constants Generation](ScriptingAPI/Editor/ConstantsGeneration.md) (`AnimatorConstantsGenerator`, `CSharpIdentifierSanitizer`, `MorphineConstantsSettings`)
   - [Authoring & Preview](ScriptingAPI/Editor/AuthoringAndPreview.md) (`MorphineDripService`, `MorphinePreviewSession`, Editor Windows & Inspector)
   - [Utilities & Extensions](ScriptingAPI/Editor/UtilitiesAndExtensions.md) (`AnimationUtilities`, `MorphExtensions`, `AnimatorControllerExtensions`, `GameObjectExtensions`, `SkinnedMeshRendererUtilities`)
+
+---
+
+## Community & Support
+
+- **Questions, Feedback & Showcases**: Join the conversation on [GitHub Discussions](https://github.com/Anodyne-Technologies/Morphine/discussions).
+- **Bug Reports & Feature Requests**: Open an issue in the [Morphine Public Repository](https://github.com/Anodyne-Technologies/Morphine/issues).
